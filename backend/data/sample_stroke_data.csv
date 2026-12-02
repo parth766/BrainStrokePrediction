@@ -1,0 +1,41 @@
+id,gender,age,hypertension,heart_disease,ever_married,work_type,Residence_type,avg_glucose_level,bmi,smoking_status,stroke
+9046,Male,67,0,1,Yes,Private,Urban,228.69,36.6,formerly smoked,1
+51676,Female,61,0,0,Yes,Self-employed,Rural,202.21,N/A,never smoked,1
+31112,Male,80,0,1,Yes,Private,Rural,105.92,32.5,never smoked,1
+60182,Female,49,0,0,Yes,Private,Urban,171.23,34.4,smokes,1
+1665,Female,79,1,0,Yes,Self-employed,Rural,174.12,24.0,never smoked,1
+56669,Male,81,0,0,Yes,Private,Urban,186.21,29.0,formerly smoked,1
+53882,Male,74,1,1,Yes,Private,Rural,70.09,27.4,never smoked,1
+10434,Female,69,0,0,No,Private,Urban,94.39,22.8,never smoked,1
+27419,Female,59,0,0,Yes,Private,Rural,76.15,N/A,Unknown,1
+60491,Female,78,0,0,Yes,Private,Urban,58.57,24.2,Unknown,1
+12109,Female,81,1,0,Yes,Private,Rural,80.43,29.7,never smoked,0
+12095,Female,61,0,1,Yes,Govt_job,Rural,120.46,36.8,smokes,0
+12175,Female,54,0,0,Yes,Private,Urban,104.51,27.3,smokes,0
+8213,Male,78,0,1,Yes,Private,Urban,219.84,N/A,Unknown,0
+5317,Female,79,0,1,Yes,Private,Urban,214.09,28.2,never smoked,0
+58202,Female,50,1,0,Yes,Self-employed,Rural,167.41,30.9,never smoked,0
+56112,Male,64,0,1,Yes,Private,Urban,191.61,37.5,smokes,0
+34120,Male,75,1,0,Yes,Private,Urban,221.29,25.8,smokes,0
+27458,Female,60,0,0,No,Private,Urban,89.22,37.8,never smoked,0
+25226,Male,57,0,1,No,Govt_job,Urban,217.08,N/A,Unknown,0
+70630,Female,71,0,0,Yes,Govt_job,Rural,193.94,22.4,smokes,0
+13861,Female,52,1,0,Yes,Self-employed,Urban,233.29,48.9,never smoked,0
+68794,Female,79,0,0,Yes,Self-employed,Rural,228.7,26.6,never smoked,0
+64778,Male,82,0,1,Yes,Private,Rural,208.3,32.5,Unknown,0
+4219,Male,71,0,0,Yes,Private,Urban,102.87,27.2,formerly smoked,0
+70822,Male,80,0,0,Yes,Self-employed,Rural,104.12,23.5,never smoked,0
+38047,Female,65,0,0,Yes,Private,Rural,100.98,28.2,formerly smoked,0
+61843,Male,58,0,0,Yes,Private,Rural,189.84,N/A,Unknown,0
+54827,Male,69,0,1,Yes,Self-employed,Urban,195.23,28.3,smokes,0
+69160,Male,59,0,0,Yes,Private,Urban,211.78,N/A,formerly smoked,0
+43717,Male,57,1,0,Yes,Private,Urban,212.08,44.2,smokes,0
+33879,Male,42,0,0,Yes,Private,Rural,83.41,25.4,Unknown,0
+39373,Female,82,1,0,Yes,Self-employed,Urban,196.92,22.2,never smoked,0
+54401,Male,80,0,1,Yes,Self-employed,Urban,252.72,30.5,formerly smoked,0
+14248,Male,48,0,0,No,Govt_job,Rural,84.2,29.7,never smoked,0
+712,Female,82,1,1,No,Private,Rural,84.03,26.5,formerly smoked,0
+47269,Male,34,0,0,Yes,Private,Urban,99.12,24.1,never smoked,0
+24977,Female,23,0,0,No,children,Rural,78.5,19.3,Unknown,0
+47306,Male,14,0,0,No,Never_worked,Rural,92.1,21.0,never smoked,0
+37219,Female,38,0,0,Yes,Govt_job,Urban,112.4,26.1,formerly smoked,0

@@ -1,0 +1,73 @@
+{
+  "dataset_file": "sample_stroke_data.csv",
+  "is_sample_dataset": true,
+  "row_count": 40,
+  "column_count": 12,
+  "duplicate_rows": 0,
+  "missing_values": {
+    "id": 0,
+    "gender": 0,
+    "age": 0,
+    "hypertension": 0,
+    "heart_disease": 0,
+    "ever_married": 0,
+    "work_type": 0,
+    "Residence_type": 0,
+    "avg_glucose_level": 0,
+    "bmi": 6,
+    "smoking_status": 0,
+    "stroke": 0
+  },
+  "class_distribution": {
+    "no_stroke_0": 30,
+    "stroke_1": 10,
+    "stroke_rate_percent": 25.0
+  },
+  "numeric_summary": {
+    "age": {
+      "mean": 63.55,
+      "median": 66.0,
+      "min": 14.0,
+      "max": 82.0
+    },
+    "avg_glucose_level": {
+      "mean": 151.45,
+      "median": 169.32,
+      "min": 58.57,
+      "max": 252.72
+    },
+    "bmi": {
+      "mean": 29.16,
+      "median": 27.8,
+      "min": 19.3,
+      "max": 48.9
+    }
+  },
+  "categorical_counts": {
+    "gender": {
+      "Male": 20,
+      "Female": 20
+    },
+    "ever_married": {
+      "Yes": 33,
+      "No": 7
+    },
+    "work_type": {
+      "Private": 24,
+      "Self-employed": 9,
+      "Govt_job": 5,
+      "children": 1,
+      "Never_worked": 1
+    },
+    "Residence_type": {
+      "Urban": 21,
+      "Rural": 19
+    },
+    "smoking_status": {
+      "never smoked": 16,
+      "formerly smoked": 8,
+      "smokes": 8,
+      "Unknown": 8
+    }
+  }
+}
